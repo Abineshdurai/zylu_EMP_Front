@@ -8,7 +8,7 @@ abstract final class AppConfig {
   static const String appName = 'zylu EMS';
 
   static const String _baseUrlOverride = String.fromEnvironment('API_BASE_URL');
-  static const String _defaultBaseUrl = 'http://192.168.1.16:8000/api';
+  static const String _defaultBaseUrl = 'http://192.168.1.13:8000/api';
 
   static const bool enableMockFallback = bool.fromEnvironment(
     'ENABLE_MOCK_FALLBACK',

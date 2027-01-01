@@ -1,5 +1,8 @@
 # Zylu EMS – Employee Management System
 
+// How To Connect::
+  -[text](lib/app/config/app_config.dart) go tho this page and change the ip to yours 
+
 A Flutter Employee Management System (EMS) frontend connected to a Laravel/PHP REST backend.
 
 ## Visual Language & Highlighting Rule
